@@ -1,0 +1,127 @@
+target,scope,mark,observation,source
+t004,Opera 12.14,[1],Basics,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L54
+t004,Opera 12.14,[1],Cookie auth,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L55
+t004,Opera 12.14,[1],JS voting buttons,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L56
+t004,Opera 12.14,[1],JS modular UI,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L57
+t004,Opera 12.14,[-],OpenPGP and signing,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L58
+t004,Opera 12.14,[1],JS clock,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L59
+t004,Opera 12.14,[ ],JS fresh.js,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L60
+t009,Netscape 4.80,[1],Basics,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L64
+t009,Netscape 4.80,[1],Cookie auth,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L65
+t009,Netscape 4.80,[ ],JS voting buttons,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L66
+t009,Netscape 4.80,[ ],JS modular UI,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L67
+t009,Netscape 4.80,[ ],OpenPGP and signing,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L68
+t009,Netscape 4.80,[1],JS clock,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L69
+t009,Netscape 4.80,[ ],JS fresh.js,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L70
+t031,SeaMonkey 2.49.5,[x],Basics,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L74
+t031,SeaMonkey 2.49.5,[x],Cookie auth,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L75
+t031,SeaMonkey 2.49.5,[x],JS voting buttons,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L76
+t031,SeaMonkey 2.49.5,[x],JS modular UI,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L77
+t031,SeaMonkey 2.49.5,[x],OpenPGP and signing,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L78
+t031,SeaMonkey 2.49.5,[x],JS clock,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L79
+t031,SeaMonkey 2.49.5,[x],JS fresh.js,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L80
+t032,Midori 9.0,[x],Basics,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L84
+t032,Midori 9.0,[x],Cookie auth,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L85
+t032,Midori 9.0,[x],JS voting buttons,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L86
+t032,Midori 9.0,[x],JS modular UI,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L87
+t032,Midori 9.0,[x],OpenPGP and signing,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L88
+t032,Midori 9.0,[x],JS clock,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L89
+t032,Midori 9.0,[x],JS fresh.js,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L90
+t002,Opera 3.62,[x],Basics,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L94
+t002,Opera 3.62,[x],Cookie auth,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L95
+t002,Opera 3.62,[ ],JS voting buttons,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L96
+t002,Opera 3.62,[ ],JS modular UI,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L97
+t002,Opera 3.62,[ ],OpenPGP and signing,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L98
+t002,Opera 3.62,[x],JS clock,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L99
+t002,Opera 3.62,[ ],JS fresh.js,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L100
+t008,Netscape 3.04 Gold,[x],Basics,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L104
+t008,Netscape 3.04 Gold,[x],Cookie auth,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L105
+t008,Netscape 3.04 Gold,[ ],JS voting buttons,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L106
+t008,Netscape 3.04 Gold,[ ],JS modular UI,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L107
+t008,Netscape 3.04 Gold,[ ],OpenPGP and signing,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L108
+t008,Netscape 3.04 Gold,[x],JS clock,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L109
+t008,Netscape 3.04 Gold,[ ],JS fresh.js,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L110
+t023,Lynx 2.8.9rel.1 (08 Jul 2018),[x],Basics,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L114
+t023,Lynx 2.8.9rel.1 (08 Jul 2018),[x],Cookie auth,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L115
+t023,Lynx 2.8.9rel.1 (08 Jul 2018),[ ],JS voting buttons,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L116
+t023,Lynx 2.8.9rel.1 (08 Jul 2018),[ ],JS modular UI,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L117
+t023,Lynx 2.8.9rel.1 (08 Jul 2018),[ ],OpenPGP and signing,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L118
+t023,Lynx 2.8.9rel.1 (08 Jul 2018),[ ],JS clock,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L119
+t023,Lynx 2.8.9rel.1 (08 Jul 2018),[ ],JS fresh.js,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L120
+t024,Links 2.20.2 (text mode),[x],Basics,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L124
+t024,Links 2.20.2 (text mode),[x],Cookie auth,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L125
+t024,Links 2.20.2 (text mode),[ ],JS voting buttons,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L126
+t024,Links 2.20.2 (text mode),[ ],JS modular UI,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L127
+t024,Links 2.20.2 (text mode),[ ],OpenPGP and signing,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L128
+t024,Links 2.20.2 (text mode),[ ],JS clock,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L129
+t024,Links 2.20.2 (text mode),[ ],JS fresh.js,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L130
+t026,w3m/0.5.3+git20180125,[x],Basics,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L134
+t026,w3m/0.5.3+git20180125,[x],Cookie auth,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L135
+t026,w3m/0.5.3+git20180125,[ ],JS voting buttons,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L136
+t026,w3m/0.5.3+git20180125,[ ],JS modular UI,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L137
+t026,w3m/0.5.3+git20180125,[ ],OpenPGP and signing,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L138
+t026,w3m/0.5.3+git20180125,[ ],JS clock,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L139
+t026,w3m/0.5.3+git20180125,[ ],JS fresh.js,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L140
+t022,OffByOne 3.5.d,[x],Basics,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L144
+t022,OffByOne 3.5.d,[x],Cookie auth,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L145
+t022,OffByOne 3.5.d,[ ],JS voting buttons,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L146
+t022,OffByOne 3.5.d,[ ],JS modular UI,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L147
+t022,OffByOne 3.5.d,[ ],OpenPGP and signing,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L148
+t022,OffByOne 3.5.d,[ ],JS clock,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L149
+t022,OffByOne 3.5.d,[ ],JS fresh.js,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L150
+t019,Wine IE 8.0,[x],Load every page,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L154
+t019,Wine IE 8.0,[-],Write new topic,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L155
+t019,Wine IE 8.0,[-],Reply to existing topic,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L156
+t019,Wine IE 8.0,[x],Vote on item,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L157
+t019,Wine IE 8.0,[-],Update button on Stats page,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L158
+t019,Wine IE 8.0,[x],Cookie auth,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L159
+t019,Wine IE 8.0,[-],Submit forms,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L160
+t019,Wine IE 8.0,[ ],JS voting buttons,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L161
+t019,Wine IE 8.0,[?],JS modular UI,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L162
+t019,Wine IE 8.0,[ ],OpenPGP and signing,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L163
+t019,Wine IE 8.0,[x],JS clock (only on post.html),https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L164
+t019,Wine IE 8.0,[ ],JS fresh.js,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L165
+t021,Mosaic 3.0 for Windows,[-],Load every page,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L169
+t021,Mosaic 3.0 for Windows,[-],"write, profile, post crash browser",https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L170
+t021,Mosaic 3.0 for Windows,[x],oher pages load,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L171
+t021,Mosaic 3.0 for Windows,[-],Write new topic,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L172
+t021,Mosaic 3.0 for Windows,[x],Reply to existing topic (with crash),https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L173
+t021,Mosaic 3.0 for Windows,[x],Vote on item (with crash),https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L174
+t021,Mosaic 3.0 for Windows,[-],Update button on Stats page (crash),https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L175
+t021,Mosaic 3.0 for Windows,[?],Cookie auth,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L176
+t021,Mosaic 3.0 for Windows,[-],Submit forms,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L177
+t021,Mosaic 3.0 for Windows,[o],JS voting buttons,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L178
+t021,Mosaic 3.0 for Windows,[o],JS modular UI,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L179
+t021,Mosaic 3.0 for Windows,[o],OpenPGP and signing,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L180
+t021,Mosaic 3.0 for Windows,[o],JS clock (only on post.html),https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L181
+t021,Mosaic 3.0 for Windows,[o],JS fresh.js,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L182
+t006,Netscape 2.0,[x],Basics,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L186
+t006,Netscape 2.0,[~],"Cookie auth (bugs, but works)",https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L187
+t006,Netscape 2.0,[o],JS voting buttons,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L188
+t006,Netscape 2.0,[o],JS modular UI,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L189
+t006,Netscape 2.0,[o],OpenPGP and signing,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L190
+t006,Netscape 2.0,[x],JS clock,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L191
+t006,Netscape 2.0,[ ],JS fresh.js,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L192
+t016,Internet Explorer 5.5,[x],Basics,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L196
+t016,Internet Explorer 5.5,[x],Cookie auth,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L197
+t016,Internet Explorer 5.5,[x],JS clock,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L198
+t017,Internet Explorer 6.0,[x],Basics,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L202
+t017,Internet Explorer 6.0,[x],Cookie auth,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L203
+t017,Internet Explorer 6.0,[x],JS clock,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L204
+t004,Opera 12.x,,Registration failed with an OpenPGP.js error.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L13
+t004,Opera 12.x,,Advanced controls could not be shown.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/bug.txt#L533
+t003,Opera 4.0,,Body click handler broke link navigation.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L32
+t016,IE 5.5,,Script error on item pages. Cause uncertain.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L24
+t014,IE 4,,Pointer blinked on clock updates.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/bug.txt#L35
+t009,Netscape 4.80,,Site overrode reader font size.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/bug.txt#L485
+t007,Netscape 2.01,,Keyboard problem with JavaScript enabled.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/bug.txt#L83
+t010,Netscape 6,,Loading indicator caused a page jump.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/bug.txt#L124
+t011,Netscape 9.0.0.6,,Menu bar appeared oversized.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/bug.txt#L12
+t020,IE 11,,Promise detection blocked OpenPGP loading.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/bug.txt#L475
+t036,Abrowser 113.0.1,,Security error at highest privacy setting.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/bug.txt#L306
+t012,IE 2,,Reported sensitivity to response headers.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L5
+t021,Mosaic,,Reported sensitivity to response headers.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L5
+t021,Mosaic,,Occasional crashes.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L19
+t014,IE 4,,Occasional crashes.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L20
+t002,Opera 3,,Occasional crashes.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L21
+t003,Opera 4.0,,Occasional crashes.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L22

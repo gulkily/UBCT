@@ -17,4 +17,4 @@ See the [initial repository plan](docs/initial-repository-plan.md) for the propo
 
 ## Status
 
-Planning and repository initialization. No browser test results or screenshot evidence have been collected yet. The proposed data formats, licensing and storage arrangements remain open to review.
+Browse the [reference browser catalog](browsers/README.md), [registry guide](docs/registry.md) and [project checklist](docs/checklist.md). The first inventory includes historical Pollyanna notes. Independent UBCT tests and captures are still pending.

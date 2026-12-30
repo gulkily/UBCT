@@ -1,0 +1,57 @@
+id,family_id,browser,version,context,reason,source
+t001,f001,Opera,2.0,,Start the Opera comparison at Pollyanna’s stated lower bound.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/README.md#L120
+t002,f001,Opera,3.62,,Compare clock scripts with cookie authentication in early Opera.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L92
+t003,f001,Opera,4.0,,Revisit the body click handler that intercepted links.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L32
+t004,f001,Opera,12.14,,Compare the working modular interface with 12.x registration reports.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L52
+t005,f002,Netscape,1.x,,Explore the early lightweight page suggested for NN1.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L4
+t006,f002,Netscape,2.0,,Investigate partial cookie handling.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L184
+t007,f002,Netscape,2.01,,Compare keyboard input with scripting enabled and disabled.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/bug.txt#L83
+t008,f002,Netscape,3.04 Gold,,Repeat the early clock and basic posting checks.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L102
+t009,f002,Netscape,4.80,,Check whether the site respects reader font choices.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L62
+t010,f002,Netscape,6.x,,Measure page movement when the loading indicator disappears.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/bug.txt#L124
+t011,f002,Netscape,9.0.0.6,,Check menu sizing at narrow widths.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/bug.txt#L12
+t012,f003,Internet Explorer,2.x,,Vary headers independently of document size.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L5
+t013,f003,Internet Explorer,3.x,,Test the lower edge of the README support range.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browserlist.txt#L4
+t014,f003,Internet Explorer,4.x,,Check pointer flicker during clock updates.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/bug.txt#L35
+t015,f003,Internet Explorer,5.x,Mac,Keep the Mac edition distinct from Windows targets.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browserlist.txt#L29
+t016,f003,Internet Explorer,5.5,,Revisit item page script errors alongside basic navigation.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L194
+t017,f003,Internet Explorer,6.0,,Anchor the dominance study with a documented posting checklist.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L200
+t018,f003,Internet Explorer,7.x,,Compare IE6 with its immediate successor.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/scratch/scratch.js#L314
+t019,f004,Wine IE,8.0,Wine,Separate page loading from form submission under Wine.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L152
+t020,f003,Internet Explorer,11,,Revisit the Promise check that blocked script loading.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/bug.txt#L475
+t021,f005,Mosaic,3.0,Windows,Distinguish successful actions from crashes after submission.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L167
+t022,f006,OffByOne,3.5.d,,Check basic posting without assuming script support.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L142
+t023,f007,Lynx,2.8.9rel.1,terminal,Preserve a text transcript of form navigation.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L112
+t024,f008,Links,2.20.2,text,Compare text and graphical output at the same version.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L122
+t025,f008,Links,2.20.2,graphical,Repeat the text specimen using the -g option.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/test/freebsd/sat24apr1234.txt#L8
+t026,f009,w3m,0.5.3+git20180125,terminal,Compare quote line wrapping with Lynx and Links.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L132
+t027,f010,Emacs EWW,,editor,Follow links and submit a form inside an editor.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browserlist.txt#L23
+t028,f011,Dillo,3.x,FreeBSD,Recreate the lightweight FreeBSD comparison.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/test/freebsd/sat24apr1234.txt#L5
+t029,f012,NetSurf,3.10,FreeBSD,Compare table layout with Dillo on FreeBSD.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/test/freebsd/sat24apr1234.txt#L14
+t030,f013,Chromium,89.x,FreeBSD,Provide the FreeBSD list’s contemporary control.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/test/freebsd/sat24apr1234.txt#L17
+t031,f014,SeaMonkey,2.49.5,,Revisit the complete seven-item checklist in a browser suite.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L72
+t032,f015,Midori,9.0,,Compare the same seven checks with SeaMonkey.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browsers.txt#L82
+t033,f016,Firefox,1.0,,Start at the earliest listed Firefox release.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/README.md#L101
+t034,f016,Firefox,2.x,Mac,Compare the Mac target with Safari on Mac.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browserlist.txt#L31
+t035,f016,Firefox,,,Provide a current comparison for Firefox derivatives.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/README.md#L101
+t036,f017,Abrowser,113.0.1,,Investigate the reported security error with matched settings.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/bug.txt#L308
+t037,f018,Safari,,Mac,Compare the desktop and mobile Safari specimens.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browserlist.txt#L30
+t038,f018,Safari,,Windows,Preserve the Windows port as a distinct target.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browserlist.txt#L32
+t039,f018,Safari,,iOS 9,Revisit forms on an older mobile system.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browserlist.txt#L28
+t040,f018,Safari,,iPhone,Compare a current phone with the iOS 9 target.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browserlist.txt#L33
+t041,f019,Chrome,,Android 7,Pair with Bromite on the same Android generation.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browserlist.txt#L25
+t042,f020,Bromite,,Android 7,Compare default settings with Android Chrome.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browserlist.txt#L24
+t043,f019,Chrome,,desktop,Provide the desktop control for the IE6 comparison.,UBCT
+t044,f021,qutebrowser,,,Try a keyboard-only journey through a quote list.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browserlist.txt#L1
+t045,f022,Luakit,,,Compare keyboard navigation with qutebrowser.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/README.md#L106
+t046,f023,LibreWolf,,,Compare cookie behavior with Firefox defaults.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/README.md#L107
+t047,f024,Pale Moon,,,Compare classical desktop rendering with Waterfox Classic.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/README.md#L108
+t048,f025,Waterfox,,,Pair the main line with Classic.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/README.md#L109
+t049,f026,Waterfox Classic,,,Track Classic independently of current Waterfox.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/README.md#L110
+t050,f027,Microsoft Edge,,,Compare Windows defaults with desktop Chrome.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/README.md#L111
+t051,f028,Brave,,,Test external assets under default filtering.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/README.md#L115
+t052,f029,Falkon,,,Compare desktop form controls with qutebrowser.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/README.md#L116
+t053,f030,Camino,,,Add another historical Mac comparison for Safari.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/README.md#L117
+t054,f031,Vivaldi,,,Compare keyboard focus order with Chrome.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/README.md#L119
+t055,f032,Samsung Internet,,Android,Compare Android browsers on the same handset.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/README.md#L121
+t056,f033,Tor Browser,,,Compare document access across browser security settings.,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/README.md#L125

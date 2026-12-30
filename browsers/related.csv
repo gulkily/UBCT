@@ -1,0 +1,10 @@
+client,scope,source
+web,Confirm product identity,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/doc/draft/browserlist.txt#L18
+Beacon,Confirm product identity,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/README.md#L118
+Samsung TV,Identify model and browser,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/README.md#L122
+Kindle,Identify device and browser,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/README.md#L123
+Liferea,Feed reader,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/README.md#L113
+QuiteRSS,Feed reader,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/README.md#L130
+Google Translate,Translation intermediary,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/README.md#L124
+wget,Retrieval client,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/README.md#L127
+curl,Retrieval client,https://github.com/gulkily/pollyanna/blob/cc01ff97329d0d477896b1baea994fc9dc4e22bb/README.md#L128
